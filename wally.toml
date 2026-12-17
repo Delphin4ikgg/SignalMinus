@@ -1,0 +1,10 @@
+[package]
+name = "jdjdmnnen/signalminus"
+version = "1.3.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+license = "MIT"
+authors = ["JDJDMNNEN"]
+description = "Signal- is a doubly-linked, yield-safe with a FIFO (First-in, First-Out) dispatch order Signal Module for Roblox."
+
+[dependencies]
